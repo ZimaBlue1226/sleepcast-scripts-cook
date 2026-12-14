@@ -26,9 +26,11 @@ Place the complete `sleepcast-scripts-cook` folder in your agent's skills direct
 Optional format validation uses Python 3 with no third-party dependencies:
 
 ```sh
-python scripts/check_script.py episode.md
-python scripts/check_script.py episode.md --wpm 125
+python scripts/check_script.py episode.md --category vintage
+python scripts/check_script.py episode.md --category fantasy --wpm 125
 ```
+
+Use the selected category. Without it only general format is checked. Vintage accepts 7, 7.5 and 8 seconds between Parts. Fantasy requires 8 seconds.
 
 The optional speed is a net reading rate, excluding pauses. The bundled `references/duration-reference.md` derives an approximate 121–129.5 words/minute range from The Ship at Twilight's recorded narration durations; 125 is a planning value within that range. This check does not validate semantic quality, translation fidelity or the new script's actual TTS duration.
 

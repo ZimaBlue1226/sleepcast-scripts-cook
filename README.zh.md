@@ -34,6 +34,6 @@
 | `examples/` | 写法示例；规则优先于示例 |
 | `scripts/check_script.py` | 可选 Python 3 格式自检，无第三方依赖 |
 
-运行 `python scripts/check_script.py 交付文件.md` 检查格式；可加 `--wpm 125` 按包内经验区间的统一规划值估算。当前经验范围约121–129.5净词/分钟，来源与限制见人声时长参考。它不审核内容，不证明新音频实际时长。
+运行 `python scripts/check_script.py 交付文件.md --category vintage` 校验古典类段间 7、7.5 或 8 秒停顿。第二世界幻想类用 `--category fantasy` 校验 8 秒停顿。省略类别仅检查通用格式。可加 `--wpm 125` 按包内经验区间的统一规划值估算。当前经验范围约121–129.5净词/分钟，来源与限制见人声时长参考。它不审核内容，不证明新音频实际时长。
 
 内容审查、TTS、BGM 制作、混音和发布不在本 skill 范围内。
